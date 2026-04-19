@@ -1,0 +1,13 @@
+# Maven - generated files
+**/target/
+
+# IntelliJ files
+.idea/
+**/*.iml
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
